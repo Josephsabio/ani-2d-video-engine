@@ -1,0 +1,26 @@
+{
+  "name": "ani-2d-video-engine",
+  "version": "0.1.0-beta.1",
+  "description": "Pure-JavaScript 2D cartoon explainer video engine (720x1280, SVG frames + ffmpeg, zero npm dependencies)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "demo": "node src/render.js examples/demo/episode.json --fast",
+    "demo:final": "node src/render.js examples/demo/episode.json"
+  },
+  "keywords": [
+    "2d-animation",
+    "video",
+    "svg",
+    "ffmpeg",
+    "explainer",
+    "tagalog"
+  ],
+  "author": "Joseph Sabio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Josephsabio/ani-2d-video-engine.git"
+  }
+}

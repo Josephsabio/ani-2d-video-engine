@@ -1,0 +1,10 @@
+node_modules/
+.frames-v4/
+.chunk-v4-*.mp4
+.joined-v4.mp4
+.chunks-v4.txt
+sfx-premix-v4.wav
+examples/demo/ani-2d-complete-sample.mp4
+examples/demo/qa-v4/
+.env
+*.key

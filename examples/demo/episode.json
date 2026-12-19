@@ -1,0 +1,67 @@
+{
+ "slug": "sample-2d-complete-suggestions",
+ "out": "ani-2d-complete-sample.mp4",
+ "narration": "narration.mp3",
+ "wordTimings": "word-timings.json",
+ "tail": 0.6,
+ "scenes": [
+  {
+   "kind": "hookGrafting",
+   "start": 0,
+   "end": 2.545,
+   "title": "PINUTOL, NABUHAY PA?",
+   "cam": "snapZoom",
+   "speedLines": true,
+   "emotion": {
+    "kind": "exclaim",
+    "x": 600,
+    "y": 470,
+    "s": 0.9
+   },
+   "transition": "speedWipe"
+  },
+  {
+   "kind": "graftingSteps",
+   "start": 2.545,
+   "end": 6.606,
+   "sign": "SCION + ROOTSTOCK",
+   "cam": "tracking",
+   "transition": "leafWipe",
+   "emotion": {
+    "kind": "idea",
+    "x": 600,
+    "y": 480,
+    "s": 0.85
+   }
+  },
+  {
+   "kind": "farmingMulch",
+   "start": 6.606,
+   "end": 9.2,
+   "sign": "MULCH: TIPID DILIG",
+   "cam": "craneUp",
+   "transition": "slideLeft",
+   "thought": {
+    "x": 430,
+    "y": 500,
+    "txt": "Tipid dilig!",
+    "s": 0.82
+   }
+  },
+  {
+   "kind": "payoff",
+   "start": 9.2,
+   "end": 11.371,
+   "title": "BUHAY ANG DUGTONG!",
+   "cam": "arc180",
+   "transition": "iris",
+   "speedLines": true,
+   "emotion": {
+    "kind": "heart",
+    "x": 600,
+    "y": 480,
+    "s": 0.9
+   }
+  }
+ ]
+}
